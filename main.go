@@ -52,4 +52,5 @@ func main() {
 
 	PrintValue(mem, "name")   //передаем Storage в функцию, просто используем интерфейс
 	PrintValue(file, "name ") //передаем Storage в функцию, просто используем интерфейс
+	fmt.Println("test change11")
 }
